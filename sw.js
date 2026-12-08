@@ -1,6 +1,6 @@
 // Service worker sederhana: hanya menyimpan cangkang aplikasi. Data tetap selalu dari Apps Script (online).
-var NAMA = 'spir-shell-v1';
-var FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+var NAMA = 'spir-shell-v2';
+var FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'logo.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(NAMA).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
 });
